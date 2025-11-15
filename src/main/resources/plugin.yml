@@ -1,0 +1,15 @@
+name: timyzony
+version: '0.1'
+main: org.theplaceholder.timyzony.TimyZony
+api-version: '1.21'
+authors: [ thePlaceholder ]
+description: Displays players local time in TAB.
+commands:
+  timezone:
+    description: Set your timezone in tab
+    usage: /timezone [remove/<timezone_name>]
+    permission: timyzony.timezone
+permissions:
+  timyzony.timezone:
+    description: Allows the usage of /timezone
+    default: true
